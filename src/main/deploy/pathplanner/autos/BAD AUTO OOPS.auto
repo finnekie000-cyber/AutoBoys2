@@ -1,0 +1,25 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Left Mid Event"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Mid to Mid test uwu"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": "AUTO BOYS 2 Autonomous",
+  "choreoAuto": false
+}
