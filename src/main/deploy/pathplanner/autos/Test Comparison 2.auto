@@ -1,0 +1,19 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Left Mid tight turn"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": "AUTO BOYS 2 Autonomous",
+  "choreoAuto": false
+}
